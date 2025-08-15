@@ -1,0 +1,840 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+/* GLOBAL STYLES */
+
+:root {
+  --primary: #ff4d30;
+  --background-color: #f8f8f8;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+.container {
+  padding: 80px 0px;
+}
+
+.row {
+  max-width: 1280px;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0px 28px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* NAV */
+
+nav {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 3;
+  background-color: transparent;
+}
+
+.nav__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 20px;
+}
+
+.nav__img {
+  width: 145px;
+}
+
+.nav__links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav__link {
+  font-size: 16px;
+  font-weight: 600;
+  transition: 300ms ease;
+}
+
+.nav__link:hover {
+  color: var(--primary);
+}
+
+.nav__btn {
+  display: flex;
+  gap: 20px;
+}
+
+.nav__login__btn {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nav__register__btn {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  outline: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.35);
+  transition: 300ms ease;
+}
+
+.nav__register__btn:hover {
+  background-color: #fa4226;
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.5);
+}
+
+.nav__menu {
+  color: black;
+  background: none;
+  border: none;
+  font-size: 24px;
+  display: none;
+}
+
+/* MENU */
+
+.menu {
+  position: fixed;
+  background-color: #f8f8f8;
+  z-index: 99;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: 300ms ease;
+}
+
+.open .menu {
+  visibility: visible;
+  opacity: 1;
+}
+
+.menu__close {
+  position: absolute;
+  top: 44px;
+  right: 32px;
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+}
+
+.menu__links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.menu__link {
+  font-size: 24px;
+}
+
+/* HEADER */
+
+header {
+  height: 100vh;
+  background-color: var(--background-color);
+}
+
+.header__container {
+  padding-top: 15%;
+}
+.header__row {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.header__background {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.header__text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  z-index: 3;
+  margin-top: 56px;
+}
+
+.header__img__wrap {
+  position: absolute;
+  max-width: 65%;
+  right: 0;
+  z-index: 2;
+  margin-top: 56px;
+}
+
+.header__img {
+  width: 100%;
+}
+
+.header__text__title1 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header__text__title2 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.primary-color {
+  color: var(--primary);
+}
+
+.header__text__para {
+  margin-top: 20px;
+  color: gray;
+}
+
+.header__btn {
+  display: flex;
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.header__text__btn {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  border-radius: 4px;
+}
+
+.header__book__button {
+  background-color: var(--primary);
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.35);
+  transition: 300ms ease;
+}
+
+.header__book__button:hover {
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.5);
+}
+
+.header__learn__btn {
+  background-color: black;
+  transition: 300ms ease;
+  border: none;
+  border: 1px solid transparent;
+}
+
+.header__learn__btn:hover {
+  background-color: white;
+  color: black;
+  border-color: black;
+  transition: 300ms ease;
+}
+
+/* FEATURES */
+
+#feature {
+  background-color: white;
+}
+
+.features__row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.features__title1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.features__title2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.feature__list {
+  display: flex;
+  padding: 0 32px;
+  gap: 56px 120px;
+  margin-top: 36px;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% / 3);
+}
+
+.feature__title {
+  font-size: 24px;
+}
+
+.feature__desc {
+  color: gray;
+  margin-top: 12px;
+}
+
+/* BANNER */
+
+#banner {
+  background-color: #2d2d2d;
+}
+
+.banner__container {
+  padding: 56px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.banner__title {
+  color: white;
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.banner__title2 {
+  color: white;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+/* CHOOSE */
+
+#choose {
+  background-color: white;
+  background-image: url(https://week-2-solo-project.vercel.app/assets/choose-bg.png);
+  background-position: -255px 255px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.choose__row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.choose__img__wrapper {
+  width: 100%;
+}
+
+.choose__img {
+  width: 100%;
+  height: 100%;
+}
+
+.choose__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 24px;
+  width: 100%;
+}
+
+.choose__text {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  gap: 12px;
+}
+
+.choose__title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.choose__title1 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.choose__para {
+  color: gray;
+  margin-top: 12px;
+}
+
+.choose__btn {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  border: none;
+  padding: 18px 30px;
+  border-radius: 4px;
+  background-color: var(--primary);
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.35);
+  transition: 300ms ease;
+  width: fit-content;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.choose__btn:hover {
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.5);
+}
+
+.choose__features {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  gap: 32px;
+}
+
+.choose__feature {
+  display: flex;
+  gap: 12px;
+}
+
+.choose__feature__logo {
+  width: 110px;
+  height: 110px;
+}
+
+.choose__feature__title {
+  font-size: 24px;
+}
+
+.choose__feature__text {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  gap: 8px;
+}
+
+.choose__feature__para {
+  font-size: 15px;
+  color: gray;
+}
+
+/* Testimonials */
+
+#testimonials {
+  background-color: var(--background-color);
+}
+
+.testimonial__row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.testimonial__title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.testimonial__title1 {
+  font-size: 42px;
+}
+
+.testimonial__para {
+  color: gray;
+  max-width: 700px;
+}
+
+.testimonial__reviews {
+  display: flex;
+  gap: 24px;
+  margin: 80px;
+}
+
+.review {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 56px;
+  gap: 40px;
+  box-shadow: 0 20px 40px 0 rgba(0, 0, 0, 0.1);
+  width: 50%;
+}
+
+.testimonial__img__wrapper {
+  height: 72px;
+  width: 72px;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.testimonial__img {
+  height: 100%;
+  width: 100%;
+}
+
+.review__author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.review__info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.review__name {
+  font-size: 18px;
+}
+
+.review__location {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.review__para {
+  font-size: 22px;
+  text-align: left;
+}
+
+.quote__icon {
+  color: var(--primary);
+  font-size: 48px;
+  margin-left: auto;
+}
+
+/* DOWNLOAD */
+
+#download {
+  background-image: url(https://car-rental-html-css.vercel.app/assets/download-bg.png);
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.download__info {
+  display: flex;
+  flex-direction: column;
+  max-width: 550px;
+  gap: 20px;
+}
+
+.download__title {
+  font-size: 42px;
+}
+
+.download__para {
+  color: gray;
+}
+
+.download__links {
+  display: flex;
+  gap: 32px;
+}
+
+.download__link {
+  width: 40%;
+}
+
+.download__link__img {
+  width: 100%;
+  height: 100%;
+}
+
+/* FOOTER */
+
+.footer__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  text-align: left;
+}
+
+.footer__content {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 25%;
+  gap: 16px;
+  text-align: left;
+}
+
+.footer__title {
+  font-size: 24px;
+}
+
+.footer__contact__para {
+  color: gray;
+}
+
+.footer__contact__links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.footer__company__links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__link {
+  color: black;
+  transition: 300ms ease;
+}
+
+.footer__link:hover {
+  color: var(--primary);
+}
+
+.working__hours {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.working__hour {
+  color: black;
+}
+
+.subs__email {
+  height: 48px;
+  width: 100%;
+  border: none;
+  outline: none;
+  background-color: var(--background-color);
+  padding: 0 16px;
+}
+
+.subs__submit__btn {
+  height: 48px;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.35);
+  transition: 300ms ease;
+}
+
+.subs__submit__btn:hover {
+  box-shadow: 0 10px 20px 0 rgba(255, 83, 48, 0.5);
+}
+
+/* MEDIA */
+
+/* LAPTOPS */
+
+@media (max-width: 1024px) {
+  /* Nav */
+
+  .nav__menu {
+    display: block;
+  }
+
+  .nav__links {
+    display: none;
+  }
+
+  .nav__btn {
+    display: none;
+  }
+
+  /* FEATURES */
+
+  .feature__list {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .feature {
+    width: 45%;
+  }
+  /* CHOOSE */
+
+  .choose__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    gap: 24px;
+    width: 100%;
+  }
+
+  .choose__text {
+    align-items: center;
+  }
+
+  .choose__feature {
+    gap: 40px;
+  }
+
+  /* TESTIMONIALS */
+
+  .testimonial__reviews {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  /* FOOTER */
+  .footer__row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .footer__content {
+    width: 45%;
+  }
+}
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+  /* NAV */
+
+  .nav__menu {
+    display: block;
+  }
+
+  .nav__links {
+    display: none;
+  }
+
+  /* HEADER */
+
+  .header__background {
+    display: none;
+  }
+
+  .header__img__wrap {
+    display: none;
+  }
+
+  .header__row {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .header__btn {
+    justify-content: center;
+  }
+
+  /* FEATURES */
+
+  .feature {
+    width: 100%;
+  }
+
+  /* DOWNLOAD */
+
+  #download {
+    background-image: none;
+  }
+
+  .download__row {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .download__text {
+    align-items: center;
+  }
+
+  .download__links {
+    justify-content: center;
+  }
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 640px) {
+  /* TESTIMONIALS */
+
+  .review {
+    padding: 20px;
+    width: 80%;
+  }
+
+  .review__para {
+    font-size: 18px;
+  }
+
+  /* FOOTER */
+
+  .footer__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .subs__email__form {
+    width: 100%;
+  }
+
+  .subs__submit__btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  /* HEADER */
+
+  .header__btn {
+    flex-direction: column;
+  }
+
+  /* CHOOSE */
+
+  .choose__feature {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* DOWNLOAD */
+
+  .download__links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .download__link {
+    width: 50%;
+  }
+}

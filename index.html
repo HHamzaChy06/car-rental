@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rent a Car</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js"></script>
+    <script
+      src="https://kit.fontawesome.com/99ce65096c.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <div class="nav__container">
+        <div class="row nav__row">
+          <div>
+            <img
+              src="https://car-rental-html-css.vercel.app/assets/logo.png"
+              alt=""
+              class="nav__img"
+            />
+          </div>
+          <div class="nav__links">
+            <a href="" class="nav__link">Home</a>
+            <a href="" class="nav__link">About</a>
+            <a href="" class="nav__link">Vehicle Models</a>
+            <a href="" class="nav__link">Testimonials</a>
+            <a href="" class="nav__link">Our Team</a>
+            <a href="" class="nav__link">Contact</a>
+          </div>
+          <div class="nav__btn">
+            <button class="nav__link nav__login__btn">Sign In</button>
+            <button class="nav__register__btn">Register</button>
+          </div>
+          <button class="nav__menu" onclick="openMenu()"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <nav class="menu">
+      <button class="menu__close" onclick="closeMenu()"><i class="fa-solid fa-x"></i></button>
+        <div class="menu__links">
+          <a href="" class="menu__link" onclick="closeMenu()">Home</a>
+          <a href="" class="menu__link" onclick="closeMenu()">About</a>
+          <a href="" class="menu__link" onclick="closeMenu()">Vehicle Models</a>
+          <a href="" class="menu__link" onclick="closeMenu()">Testimonials</a>
+          <a href="" class="menu__link" onclick="closeMenu()">Our Team</a>
+          <a href="" class="menu__link" onclick="closeMenu()">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+      <div class="container header__container">
+        <img
+          src="	https://car-rental-html-css.vercel.app/assets/header-bg.png"
+          alt=""
+          class="header__background"
+        />
+        <div class="row header__row">
+          <div class="header__text">
+            <h4 class="header__text__title1">Plan your trip now</h4>
+            <h1 class="header__text__title2">
+              Save <span class="primary-color">big</span> with our car rental
+            </h1>
+            <p class="header__text__para">
+              Rent the car of your dreams. Unbeatable prices, unlimited miles,
+              flexible pick-up options and much more.
+            </p>
+            <div class="header__btn">
+              <button class="header__text__btn header__book__button">
+                <span class="header__book">Book Ride</span>
+                <i class="fa-regular fa-circle-check"></i>
+              </button>
+              <button class="header__text__btn header__learn__btn">
+                <span class="header__learn">Learn More</span>
+                <i class="fa-solid fa-angle-right"></i>
+              </button>
+            </div>
+          </div>
+          <figure class="header__img__wrap">
+            <img
+              src="https://car-rental-html-css.vercel.app/assets/header-car.png"
+              alt=""
+              class="header__img"
+            />
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <section id="features">
+        <div class="container">
+          <div class="row features__row">
+            <h4 class="features__title1">Plan your trip now</h4>
+            <h2 class="features__title2">Quick and easy car rental</h2>
+            <div class="feature__list">
+              <div class="feature">
+                <div class="image__wrap">
+                  <img
+                    src="https://car-rental-html-css.vercel.app/assets/feature-1.png"
+                    alt=""
+                  />
+                </div>
+                <h4 class="feature__title">Select Car</h4>
+                <p class="feature__desc">
+                  We offers a big range of vehicles for all your driving needs.
+                  We have the perfect car to meet your needs
+                </p>
+              </div>
+              <div class="feature">
+                <div class="image__wrap">
+                  <img
+                    src="https://car-rental-html-css.vercel.app/assets/feature-1.png"
+                    alt=""
+                  />
+                </div>
+                <h4 class="feature__title">Contact Operator</h4>
+                <p class="feature__desc">
+                  Our knowledgeable and friendly operators are always ready to
+                  help with any questions or concerns
+                </p>
+              </div>
+              <div class="feature">
+                <div class="image__wrap">
+                  <img
+                    src="https://car-rental-html-css.vercel.app/assets/feature-1.png"
+                    alt=""
+                  />
+                </div>
+                <h4 class="feature__title">Let's Drive</h4>
+                <p class="feature__desc">
+                  Whether you're hitting the open road, we've got you covered
+                  with our wide range of cars
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="banner">
+        <div class="banner__container">
+          <h2 class="banner__title">Save big with our cheap car rental!</h2>
+          <h3 class="banner__title2">
+            Top Airports. Local Suppliers.
+            <span class="primary-color">24/7</span> Support.
+          </h3>
+        </div>
+      </section>
+
+      <section id="choose">
+        <div class="container">
+          <div class="row choose__row">
+            <figure class="choose__img__wrapper">
+              <img
+                src="https://car-rental-html-css.vercel.app/assets/choose-car.png"
+                alt=""
+                class="choose__img"
+              />
+            </figure>
+            <div class="choose__content">
+              <div class="choose__text">
+                <h3 class="choose__title">Why Choose Us</h3>
+                <h2 class="choose__title1">
+                  Best valued deals you will ever find
+                </h2>
+                <p class="choose__para">
+                  Discover the best deals you'll ever find with our unbeatable
+                  offers. We're dedicated to providing you with the best value
+                  for your money, so you can enjoy top-quality services and
+                  products without breaking the bank. Our deals are designed to
+                  give you the ultimate renting experience, so don't miss out on
+                  your chance to save big.
+                </p>
+                <button class="choose__btn">
+                  <span class="header__learn">Find Details</span>
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+              <div class="choose__features">
+                <div class="choose__feature">
+                  <figure class="choose__feature__logo">
+                    <img
+                      src="https://car-rental-html-css.vercel.app/assets/choose-1.png"
+                      alt=""
+                      class="choose__feature__img"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__title">Cross Country Drive</h4>
+                    <p class="choose__feature__para">
+                      Take your driving experience to the next level with our
+                      top-notch vehicles for your cross-country adventures.
+                    </p>
+                  </div>
+                </div>
+                <div class="choose__feature">
+                  <figure class="choose__feature__logo">
+                    <img
+                      src="https://car-rental-html-css.vercel.app/assets/choose-2.png"
+                      alt=""
+                      class="choose__feature__img"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__title">
+                      All Inclusive Pricing
+                    </h4>
+                    <p class="choose__feature__para">
+                      Get everything you need in one convenient, transparent
+                      price with our all-inclusive pricing policy.
+                    </p>
+                  </div>
+                </div>
+                <div class="choose__feature">
+                  <figure class="choose__feature__logo">
+                    <img
+                      src="https://car-rental-html-css.vercel.app/assets/choose-3.png"
+                      alt=""
+                      class="choose__feature__img"
+                    />
+                  </figure>
+                  <div class="choose__feature__text">
+                    <h4 class="choose__feature__title">No Hidden Charges</h4>
+                    <p class="choose__feature__para">
+                      Enjoy peace of mind with our no hidden charges policy. We
+                      believe in transparent and honest pricing.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials">
+        <div class="container">
+          <div class="row testimonial__row">
+            <h2 class="testimonial__title">Reviewed by People</h2>
+            <h3 class="testimonial__title1">Client's Testimonials</h3>
+            <p class="testimonial__para">
+              Discover the positive impact we've made on the our clients by
+              reading through their testimonials. Our clients have experienced
+              our service and results, and they're eager to share their positive
+              experiences with you.
+            </p>
+            <div class="testimonial__reviews">
+              <div class="review">
+                <p class="review__para">
+                  "We rented a car from this website and had an amazing
+                  experience! The booking was easy and the rental rates were
+                  very affordable. "
+                </p>
+                <div class="review__author">
+                  <figure class="testimonial__img__wrapper">
+                    <img
+                      src="https://car-rental-html-css.vercel.app/assets/testimonial-1.jpg"
+                      alt=""
+                      class="testimonial__img"
+                    />
+                  </figure>
+                  <div class="review__info">
+                    <h4 class="review__name">Parry Hotter</h4>
+                    <h5 class="review__location">Belgrade</h5>
+                  </div>
+                  <i class="quote__icon"
+                    ><i class="fa-solid fa-quote-right"></i
+                  ></i>
+                </div>
+              </div>
+              <div class="review">
+                <p class="review__para">
+                  "We rented a car from this website and had an amazing
+                  experience! The booking was easy and the rental rates were
+                  very affordable. "
+                </p>
+                <div class="review__author">
+                  <figure class="testimonial__img__wrapper">
+                    <img
+                      src="https://car-rental-html-css.vercel.app/assets/testimonial-2.jpg"
+                      alt=""
+                      class="testimonial__img"
+                    />
+                  </figure>
+                  <div class="review__info">
+                    <h4 class="review__name">Ron Rizzly</h4>
+                    <h5 class="review__location">Novi Sad</h5>
+                  </div>
+                  <i class="quote__icon"
+                    ><i class="fa-solid fa-quote-right"></i
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="download">
+        <div class="container">
+          <div class="row download__row">
+            <div class="download__info">
+              <h2 class="download__title">
+                Download our app to get most out of it
+              </h2>
+              <p class="download__para">
+                Thrown shy denote ten ladies though ask saw. Or by to he going
+                think order event music. Incommode so intention defective at
+                convinced. Led income months itself and houses you.
+              </p>
+              <div class="download__links">
+                <a href="" class="download__link">
+                  <img
+                    src="https://car-rental-html-css.vercel.app/assets/google-play.svg"
+                    alt=""
+                    class="download__link__img"
+                  />
+                <a href="" class="download__link">
+                  <img
+                    src="https://car-rental-html-css.vercel.app/assets/app-store.svg"
+                    alt=""
+                    class="download__link__img"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="row footer__row">
+            <div class="footer__contact footer__content">
+              <h4 class="footer__title">CAR Rental</h4>
+              <p class="footer__contact__para">We offer a big range of vehicles for all your driving needs. We have the perfect car to meet your needs.</p>
+              <div class="footer__contact__links">
+                <a href="" class="footer__contact__link footer__link"><i class="fa-solid fa-phone footer__contact__icon"></i><span class="contact__span">(123) -456-789</span></a>
+                <a href="" class="footer__contact__link footer__link"><i class="fa-solid fa-envelope footer__contact__icon"></i><span class="contact__span">carrental@gmail.com</span></a>
+                <a href="" class="footer__contact__link">Designed by Hamza</a>
+              </div>
+            </div>
+              <div class="footer__company footer__content">
+                <h4 class="footer__title">COMPANY</h4>
+                <div class="footer__company__links">
+                  <a href="" class="company__link footer__link">New York</a>
+                  <a href="" class="company__link footer__link">Careers</a>
+                  <a href="" class="company__link footer__link">Mobile</a>
+                  <a href="" class="company__link footer__link">Blog</a>
+                  <a href="" class="company__link footer__link">How we work</a>
+                </div>
+              </div>
+              <div class="footer__working__hours footer__content">
+                <h4 class="footer__title">WORKING HOURS</h4>
+                <div class="working__hours">
+                  <span class="working__hour">Mon - Fri: 9:00AM - 9:00PM</span>
+                  <span class="working__hour">Sat: 9:00AM - 19:00PM</span>
+                  <span class="working__hour">Sun: Closed</span>
+                </div>
+              </div>
+              <div class="footer__subscription footer__content">
+                <h4 class="footer__title">SUBSCRIPTION</h4>
+                <p class="subs__para">Subscribe your Email address for latest news & updates.</p>
+                <form action="" class="subs__email__form">
+                  <input type="email" placeholder="Enter Email Address" class="subs__email"></form>
+                  <button class="subs__submit__btn">Submit</button>               
+              </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
